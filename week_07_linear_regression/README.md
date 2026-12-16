@@ -21,7 +21,7 @@
 
 ## Материалы недели
 
-- [Практика: Ridge, Lasso и Elastic Net на Palmer Penguins](practice/02_regularization_lab.ipynb): запускаемый notebook, сравнение весов, подбор параметров по CV и отложенный тест.
+- [Практика: Ridge, Lasso и Elastic Net на Diabetes](practice/02_regularization_lab.ipynb): короткий анализ данных, дефолты и изменённые параметры моделей, квадраты весов, точные нули и смесь L1/L2. Данные загружаются из scikit-learn без интернета.
 
 - [presentations/](presentations/): дополнительные материалы по регуляризации. Читайте карточку источника/маршрут в этой папке; углублённые разделы не обязательны для первого прохождения.
 - [practice/01_linear_regression_from_scratch.ipynb](practice/01_linear_regression_from_scratch.ipynb): авторская практика с русскими пояснениями, формулами, кодом, графиками и проверками.
